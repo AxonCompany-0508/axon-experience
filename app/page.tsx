@@ -191,8 +191,8 @@ function RangeField({
         onChange={(event) => onChange(Number(event.target.value))}
       />
       <span className="range-limits">
-        <span>{min === 1 ? "1" : currency(min)}</span>
-        <span>{max === 100 ? "100%" : currency(max)}</span>
+        <span>{min === 1 ? "1%" : currency(min)}</span>
+        <span>{max === 40 ? "40%" : currency(max)}</span>
       </span>
     </label>
   );
