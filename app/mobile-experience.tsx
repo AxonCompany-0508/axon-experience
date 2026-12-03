@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { FormEvent, ReactNode, useEffect, useMemo, useState } from "react";
 
 type Challenge = {
@@ -134,8 +135,16 @@ function money(value: number) {
   }).format(value);
 }
 
-function MobileBrandMark() {
-  return <span className="m-brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>;
+function MobileBrandMark({ size = 42 }: { size?: number }) {
+  return (
+    <Image
+      src="/axon-logo.svg"
+      alt="Axon — O sinal que move o seu negócio"
+      width={size}
+      height={size}
+      className="m-brand-logo"
+    />
+  );
 }
 
 function ChapterLabel({ number, children }: { number: string; children: ReactNode }) {
@@ -244,6 +253,7 @@ export function MobileExperience() {
       <section className="m-hero m-chapter" id="m-inicio">
         <div className="m-hero-topline"><span>AXON / EXPERIENCE</span><span>UMA ESTRUTURA DE CRESCIMENTO</span></div>
         <div className="m-hero-content">
+          <MobileBrandMark size={132} />
           <p className="m-eyebrow"><span /> ESTRATÉGIA · MARKETING · TECNOLOGIA</p>
           <h1>Crescimento não acontece por acaso.<em> É construído.</em></h1>
           <p className="m-hero-description">
@@ -477,7 +487,7 @@ export function MobileExperience() {
               </>
             )}
           </form>
-          <div className="m-brand-signoff"><MobileBrandMark /><span>O SINAL QUE MOVIMENTA SEU NEGÓCIO.</span></div>
+          <div className="m-brand-signoff"><MobileBrandMark size={48} /><span>O SINAL QUE MOVE O SEU NEGÓCIO.</span></div>
         </div>
       </section>
 
