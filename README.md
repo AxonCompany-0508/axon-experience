@@ -24,7 +24,7 @@ A branch `development` contém a primeira versão visual e funcional do front-en
 
 ## Tecnologias
 
-- Next.js 15
+- Next.js 16.4.6
 - React 19
 - TypeScript
 - CSS responsivo
