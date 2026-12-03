@@ -253,7 +253,6 @@ export function MobileExperience() {
       <section className="m-hero m-chapter" id="m-inicio">
         <div className="m-hero-topline"><span>AXON / EXPERIENCE</span><span>UMA ESTRUTURA DE CRESCIMENTO</span></div>
         <div className="m-hero-content">
-          <MobileBrandMark size={132} />
           <p className="m-eyebrow"><span /> ESTRATÉGIA · MARKETING · TECNOLOGIA</p>
           <h1>Crescimento não acontece por acaso.<em> É construído.</em></h1>
           <p className="m-hero-description">
@@ -267,7 +266,7 @@ export function MobileExperience() {
         <div className="m-hero-system">
           <div className="m-system-ring m-ring-one" />
           <div className="m-system-ring m-ring-two" />
-          <div className="m-system-center"><MobileBrandMark /><strong>AXON</strong><small>GROWTH STRUCTURE</small></div>
+          <div className="m-system-center"><strong>AXON</strong><small>GROWTH STRUCTURE</small></div>
           <button className="m-system-node m-node-top" type="button" onClick={() => { setActivePillar("strategy"); goToChapter("m-estrutura"); }}>ESTRATÉGIA</button>
           <button className="m-system-node m-node-right" type="button" onClick={() => { setActivePillar("marketing"); goToChapter("m-estrutura"); }}>MARKETING</button>
           <button className="m-system-node m-node-bottom" type="button" onClick={() => { setActivePillar("technology"); goToChapter("m-estrutura"); }}>TECNOLOGIA</button>
@@ -487,7 +486,7 @@ export function MobileExperience() {
               </>
             )}
           </form>
-          <div className="m-brand-signoff"><MobileBrandMark size={48} /><span>O SINAL QUE MOVE O SEU NEGÓCIO.</span></div>
+          <div className="m-brand-signoff"><strong>AXON</strong><span>O SINAL QUE MOVE O SEU NEGÓCIO.</span></div>
         </div>
       </section>
 
