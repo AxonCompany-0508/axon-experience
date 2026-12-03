@@ -275,7 +275,6 @@ export default function HomePage() {
 
       <section className="hero section-shell" id="inicio">
         <div className="hero-copy">
-          <Image src="/axon-logo.svg" alt="Axon — O sinal que move o seu negócio" width={150} height={150} className="hero-brand-logo" priority />
           <p className="eyebrow"><span className="eyebrow-line" /> ESTRATÉGIA · MARKETING · TECNOLOGIA · OPERAÇÃO</p>
           <h1>
             Crescimento não acontece por acaso.
@@ -425,7 +424,7 @@ export default function HomePage() {
                   {selectedPillar.outputs.map((output) => <span key={output}>{output}</span>)}
                 </div>
               </div>
-              <div className="pillar-detail-mark"><BrandMark /></div>
+              <div className="pillar-detail-mark"><span className="pillar-detail-wordmark">AXON</span></div>
             </div>
           </div>
         </div>
@@ -619,7 +618,7 @@ export default function HomePage() {
             <span className="availability-note"><i /> PRODUTOS E RECURSOS APRESENTADOS CONFORME SUA DISPONIBILIDADE</span>
           </div>
           <div className="ecosystem-card">
-            <div className="ecosystem-card-top"><BrandMark /><span>AXON / ECOSYSTEM</span></div>
+            <div className="ecosystem-card-top"><strong className="ecosystem-wordmark">AXON</strong><span>AXON / ECOSYSTEM</span></div>
             <div className="ecosystem-visual">
               <div className="ecosystem-line line-one" />
               <div className="ecosystem-line line-two" />
@@ -646,7 +645,7 @@ export default function HomePage() {
               diferentes. Conte um pouco sobre o seu momento para iniciarmos
               uma conversa com contexto.
             </p>
-            <div className="closing-signature"><BrandMark /><span>AXON — O SINAL QUE MOVIMENTA SEU NEGÓCIO.</span></div>
+            <div className="closing-signature"><strong>AXON</strong><span>O SINAL QUE MOVIMENTA SEU NEGÓCIO.</span></div>
           </div>
 
           <form className="diagnostic-form" onSubmit={handleDiagnostic}>
