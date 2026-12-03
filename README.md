@@ -20,7 +20,8 @@ A branch `development` contém a primeira versão visual e funcional do front-en
 - AXON LAB com simulador de cenários.
 - Apresentação conceitual do ecossistema.
 - Formulário demonstrativo de diagnóstico.
-- Layout responsivo para desktop e dispositivos móveis.
+- Layout desktop e experiência mobile dedicada, criada para toque e navegação por capítulos.
+- No mobile: mapa de capítulos, progresso fixo, desafios selecionáveis, pilares expansíveis, navegação T3D, simulador com controles táteis e formulário demonstrativo.
 
 ## Tecnologias
 
