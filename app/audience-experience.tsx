@@ -88,8 +88,9 @@ export function AudienceExperience() {
   const [radarIndex, setRadarIndex] = useState(() => Math.floor(Date.now() / 86400000) % radarItems.length);
   const [showResult, setShowResult] = useState(false);
   const radar = radarItems[radarIndex];
+  const answeredCount = answers.filter((answer) => typeof answer === "number").length;
   const profile = useMemo(() => {
-    if (answers.length !== questions.length) return profiles[0];
+    if (answeredCount !== questions.length) return profiles[0];
     const total = answers.reduce((sum, score) => sum + score, 0);
     return profiles[Math.min(2, Math.floor(total / 2.5))];
   }, [answers]);
@@ -118,8 +119,8 @@ export function AudienceExperience() {
             <div className="audience-card-top"><span>01 / INTERAÇÃO</span><span>3 PERGUNTAS</span></div>
             <p className="audience-overline">UM TESTE RÁPIDO DE PERSPECTIVA</p>
             <h3>Qual é o seu jeito de enxergar oportunidades?</h3>
-            <div className="audience-progress" aria-label={`Pergunta ${Math.min(answers.length + 1, 3)} de 3`}>
-              <i style={{ width: (answers.length / questions.length) * 100 + "%" }} />
+            <div className="audience-progress" aria-label={`Pergunta ${Math.min(answeredCount + 1, 3)} de 3`}>
+              <i style={{ width: (answeredCount / questions.length) * 100 + "%" }} />
             </div>
             {questions.map((question, index) => (
               <fieldset className="audience-question" key={question.prompt}>
@@ -139,7 +140,7 @@ export function AudienceExperience() {
                 </div>
               </fieldset>
             ))}
-            {showResult && answers.length === questions.length ? (
+            {showResult && answeredCount === questions.length ? (
               <div className="audience-result" aria-live="polite">
                 <span>SEU PERFIL DE PERSPECTIVA</span>
                 <h4>{profile.title}</h4>
