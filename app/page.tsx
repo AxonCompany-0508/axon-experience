@@ -265,6 +265,7 @@ export default function HomePage() {
 
         <nav className={menuOpen ? "main-nav is-open" : "main-nav"} aria-label="Navegação principal">
           <a href="#perspectiva" onClick={closeMenu}>Perspectiva</a>
+          <a href="#axon-radar" onClick={closeMenu}>Radar Axon</a>
           <a href="#estrutura" onClick={closeMenu}>Estrutura</a>
           <a href="#metodo" onClick={closeMenu}>Método T3D</a>
           <a href="#lab" onClick={closeMenu}>Axon Lab</a>
