@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useMemo, useState } from "react";
+import Image from "next/image";
 import { MobileExperience } from "./mobile-experience";
 
 type Challenge = {
@@ -151,12 +152,14 @@ function ArrowIcon() {
 
 function BrandMark() {
   return (
-    <span className="brand-mark" aria-hidden="true">
-      <i />
-      <i />
-      <i />
-      <i />
-    </span>
+    <Image
+      src="/axon-logo.svg"
+      alt="Axon — O sinal que move o seu negócio"
+      width={64}
+      height={64}
+      className="brand-logo"
+      priority
+    />
   );
 }
 
@@ -272,6 +275,7 @@ export default function HomePage() {
 
       <section className="hero section-shell" id="inicio">
         <div className="hero-copy">
+          <Image src="/axon-logo.svg" alt="Axon — O sinal que move o seu negócio" width={150} height={150} className="hero-brand-logo" priority />
           <p className="eyebrow"><span className="eyebrow-line" /> ESTRATÉGIA · MARKETING · TECNOLOGIA · OPERAÇÃO</p>
           <h1>
             Crescimento não acontece por acaso.
