@@ -3,6 +3,7 @@
 import { FormEvent, useMemo, useState } from "react";
 import Image from "next/image";
 import { MobileExperience } from "./mobile-experience";
+import { AudienceExperience } from "./audience-experience";
 
 type Challenge = {
   id: string;
@@ -381,6 +382,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <AudienceExperience />
 
       <section className="structure-section" id="estrutura">
         <div className="section-shell">
