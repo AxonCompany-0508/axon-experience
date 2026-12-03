@@ -1,27 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
-  <title id="title">Axon — O sinal que move o seu negócio</title>
-  <desc id="desc">Símbolo de conexão em verde turquesa e nome Axon sobre um círculo azul-marinho.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Símbolo Axon</title>
+  <desc id="desc">Símbolo de conexão em verde turquesa, sem fundo.</desc>
   <defs>
-    <radialGradient id="bg" cx="58%" cy="34%" r="75%">
-      <stop offset="0" stop-color="#071d2a"/>
-      <stop offset=".72" stop-color="#020b1a"/>
-      <stop offset="1" stop-color="#010713"/>
-    </radialGradient>
     <linearGradient id="signal" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#00d9a9"/>
       <stop offset="1" stop-color="#00bfa5"/>
     </linearGradient>
   </defs>
-  <circle cx="400" cy="400" r="397" fill="url(#bg)"/>
-  <g fill="none" stroke="url(#signal)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M276 245 L505 145"/>
-    <path d="M276 245 L505 345"/>
+  <g fill="none" stroke="url(#signal)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 80 L119 35"/>
+    <path d="M36 80 L119 125"/>
   </g>
-  <circle cx="276" cy="245" r="34" fill="#00cbaa"/>
-  <circle cx="505" cy="145" r="28" fill="#061321" stroke="#00cbaa" stroke-width="18"/>
-  <circle cx="505" cy="345" r="28" fill="#061321" stroke="#00cbaa" stroke-width="18"/>
-  <text x="400" y="535" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="164" font-weight="700" letter-spacing="-8">
-    <tspan fill="#f7f8fa">A</tspan><tspan fill="#00cba8">xon</tspan>
-  </text>
-  <text x="400" y="590" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="5.2" fill="#f3f5f6">O <tspan fill="#00cba8" font-weight="700">SINAL</tspan> QUE MOVE O SEU NEGÓCIO.</text>
+  <circle cx="36" cy="80" r="13" fill="#00cbaa"/>
+  <circle cx="119" cy="35" r="11" fill="#00cbaa"/>
+  <circle cx="119" cy="125" r="11" fill="#00cbaa"/>
 </svg>
