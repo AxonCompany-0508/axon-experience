@@ -29,6 +29,13 @@ A branch `development` contém a primeira versão visual e funcional do front-en
 - TypeScript
 - CSS responsivo
 
+## Publicação na Vercel
+
+- Branch `main`: ambiente de produção.
+- Branch `development`: ambiente de preview para revisão.
+- Com a integração GitHub da Vercel conectada, novos pushes em `development` geram deployments de preview automaticamente.
+- O merge do Pull Request aprovado para `main` publica a versão de produção.
+
 ## Executar localmente
 
 Requer Node.js 20.9 ou superior.
