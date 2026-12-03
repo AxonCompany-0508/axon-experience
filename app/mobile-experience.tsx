@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useEffect, useMemo, useState } from "react";
+import { FormEvent, ReactNode, useEffect, useMemo, useState } from "react";
 
 type Challenge = {
   id: string;
@@ -138,7 +138,7 @@ function MobileBrandMark() {
   return <span className="m-brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>;
 }
 
-function ChapterLabel({ number, children }: { number: string; children: React.ReactNode }) {
+function ChapterLabel({ number, children }: { number: string; children: ReactNode }) {
   return (
     <div className="m-chapter-label">
       <span>{number} / 06</span>
@@ -271,7 +271,7 @@ export function MobileExperience() {
 
       <section className="m-section m-chapter" id="m-desafio">
         <div className="m-section-inner">
-          <ChapterLabel number="01">SEU MOMENTO</ChapterLabel>
+          <ChapterLabel number="02">SEU MOMENTO</ChapterLabel>
           <p className="m-overline">UMA PERGUNTA PARA COMEÇAR</p>
           <h2>O que mais impede sua empresa de <em>avançar hoje?</em></h2>
           <p className="m-section-intro">Toque no ponto que mais conversa com sua realidade. Explore a leitura e veja uma direção possível.</p>
@@ -313,7 +313,7 @@ export function MobileExperience() {
 
       <section className="m-section m-section-dark m-chapter" id="m-estrutura">
         <div className="m-section-inner">
-          <ChapterLabel number="02">A ESTRUTURA</ChapterLabel>
+          <ChapterLabel number="03">A ESTRUTURA</ChapterLabel>
           <p className="m-overline m-overline-light">CRESCIMENTO É CONEXÃO</p>
           <h2>Quatro pilares.<em> Uma direção.</em></h2>
           <p className="m-section-intro m-intro-light">Toque em cada parte da estrutura. Perceba como uma área influencia as outras.</p>
@@ -348,7 +348,7 @@ export function MobileExperience() {
 
       <section className="m-section m-chapter" id="m-t3d">
         <div className="m-section-inner">
-          <ChapterLabel number="03">MÉTODO T3D</ChapterLabel>
+          <ChapterLabel number="04">MÉTODO T3D</ChapterLabel>
           <p className="m-overline">TRÊS DIMENSÕES, UMA DIREÇÃO</p>
           <h2>Marketing conectado <em>ao crescimento.</em></h2>
           <p className="m-section-intro">Deslize pelas dimensões ou toque em uma delas para descobrir seu papel.</p>
@@ -385,7 +385,7 @@ export function MobileExperience() {
 
       <section className="m-section m-section-lab m-chapter" id="m-lab">
         <div className="m-section-inner">
-          <ChapterLabel number="04">AXON LAB</ChapterLabel>
+          <ChapterLabel number="05">AXON LAB</ChapterLabel>
           <p className="m-overline m-overline-light">SEUS NÚMEROS. SUAS HIPÓTESES.</p>
           <h2>Vamos brincar com <em>cenários reais?</em></h2>
           <p className="m-section-intro m-intro-light">Mova os controles e veja como as premissas mudam a projeção. Não é promessa de resultado: é uma forma de pensar o negócio.</p>
@@ -436,7 +436,7 @@ export function MobileExperience() {
 
       <section className="m-section m-section-close m-chapter" id="m-conversa">
         <div className="m-section-inner">
-          <ChapterLabel number="05">SEU PRÓXIMO PASSO</ChapterLabel>
+          <ChapterLabel number="06">SEU PRÓXIMO PASSO</ChapterLabel>
           <p className="m-overline m-overline-light">A EXPERIÊNCIA CONTINUA NA SUA EMPRESA</p>
           <h2>Seu negócio tem uma próxima fase.<em> Vamos entender qual é?</em></h2>
           <p className="m-section-intro m-intro-light">A Axon conecta estratégia, marketing, tecnologia e operação para construir uma estrutura coerente com o momento de cada empresa.</p>
