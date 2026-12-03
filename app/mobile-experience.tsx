@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { AudienceExperience } from "./audience-experience";
 import { FormEvent, ReactNode, useEffect, useMemo, useState } from "react";
 
 type Challenge = {
@@ -319,6 +320,8 @@ export function MobileExperience() {
           <p className="m-small-note">Esta leitura é um ponto de partida. A estratégia depende do contexto de cada empresa.</p>
         </div>
       </section>
+
+      <div className="mobile-audience-wrap"><AudienceExperience /></div>
 
       <section className="m-section m-section-dark m-chapter" id="m-estrutura">
         <div className="m-section-inner">
