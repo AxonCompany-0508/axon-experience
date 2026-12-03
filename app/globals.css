@@ -1132,3 +1132,42 @@ button { color: inherit; }
     height: 42px;
   }
 }
+
+
+/* Logo: símbolo transparente reservado ao cabeçalho e ao rodapé */
+.brand-logo,
+.m-brand-logo {
+  display: block;
+  width: 34px;
+  height: 34px;
+  border-radius: 0;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+.brand-footer .brand-logo { width: 40px; height: 40px; }
+.m-footer .m-brand-logo { width: 34px; height: 34px; }
+.m-header .m-brand-logo { width: 32px; height: 32px; }
+.hero-brand-logo,
+.m-hero-content > .m-brand-logo,
+.m-brand-signoff .m-brand-logo { display: none; }
+.pillar-detail-wordmark {
+  color: #a9d9b9;
+  font: 800 25px var(--font-display);
+  letter-spacing: .16em;
+}
+.ecosystem-card-top .ecosystem-wordmark {
+  color: var(--green);
+  font: 800 16px var(--font-display);
+  letter-spacing: .15em;
+}
+.closing-signature strong,
+.m-brand-signoff strong {
+  color: #bce1c5;
+  font: 800 17px var(--font-display);
+  letter-spacing: .16em;
+}
+.m-brand-signoff strong { font-size: 13px; }
+@media (max-width: 740px) {
+  .m-header .m-brand-logo { width: 30px; height: 30px; }
+  .m-footer .m-brand-logo { width: 34px; height: 34px; }
+}
