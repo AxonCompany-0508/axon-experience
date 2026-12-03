@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useMemo, useState } from "react";
+import { MobileExperience } from "./mobile-experience";
 
 type Challenge = {
   id: string;
@@ -238,6 +239,8 @@ export default function HomePage() {
   }
 
   return (
+    <>
+      <div className="desktop-experience">
     <main>
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Axon — início" onClick={closeMenu}>
@@ -706,5 +709,8 @@ export default function HomePage() {
         </div>
       </footer>
     </main>
+      </div>
+      <MobileExperience />
+    </>
   );
 }
